@@ -1,0 +1,42 @@
+ body { margin: 0; font-family: "Times New Roman", serif; }
+
+    /* Flex container: arranges the cards */
+    .container {
+      display: flex;
+      flex-direction: row;        /* row = left to right; try column */
+      justify-content: center;    /* main axis (horizontal) */
+      align-items: flex-start;    /* cross axis (vertical) */
+      flex-wrap: wrap;            /* next line if no space */
+      gap: 12px;
+      padding: 10px;
+    }
+
+    /* Each card is also a flex container (column) */
+    .card {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      width: 180px;
+      padding: 10px 8px;
+      background-color: #fff;
+      border-radius: 6px;
+      box-shadow: 0 1px 5px rgba(0, 0, 0, 0.2);
+      text-align: center;
+    }
+
+    .avatar {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      width: 52px;
+      height: 52px;
+      border-radius: 50%;
+      background-color: #007bff;
+      color: white;
+      font-weight: bold;
+      font-size: 13px;
+      margin-bottom: 8px;
+    }
+
+    .card h3 { margin: 0 0 4px 0; font-size: 12px; }
+    .card p  { margin: 0; font-size: 9px; line-height: 1.35; color: #444; }
