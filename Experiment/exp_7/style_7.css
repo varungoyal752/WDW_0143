@@ -1,0 +1,38 @@
+ body { margin: 8px; font-family: "Times New Roman", serif; }
+
+    /* BLOCK: takes the full width of the page */
+    header {
+      display: block;
+      background-color: lightgray;
+      text-align: center;
+      padding: 10px;
+      font-size: 12px;
+    }
+
+    /* INLINE: only as wide as its text, sits inside a line */
+    .highlight {
+      display: inline;
+      color: red;
+    }
+
+    /* INLINE-BLOCK: sits in a row but accepts padding / width / height */
+    .menu1 { margin: 10px 0 0 0; }
+    .menu1 a {
+      display: inline-block;
+      background-color: lightblue;
+      padding: 4px 3px;
+      margin-right: 6px;
+      font-size: 11px;
+    }
+
+    /* FLOAT: pushes items to the left, side by side */
+    .menu2 a {
+      float: left;
+      background-color: lightgreen;
+      padding: 4px 3px;
+      margin: 0 6px 0 0;
+      font-size: 11px;
+    }
+
+    /* CLEAR: stops the content below from wrapping around floated links */
+    .clear-box { clear: both; height: 18px; }
