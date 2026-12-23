@@ -1,17 +1,15 @@
  body { margin: 0; font-family: "Times New Roman", serif; }
 
-    /* Flex container: arranges the cards */
     .container {
       display: flex;
-      flex-direction: row;        /* row = left to right; try column */
-      justify-content: center;    /* main axis (horizontal) */
-      align-items: flex-start;    /* cross axis (vertical) */
-      flex-wrap: wrap;            /* next line if no space */
+      flex-direction: row;        
+      justify-content: center;    
+      align-items: flex-start;   
+      flex-wrap: wrap;           
       gap: 12px;
       padding: 10px;
     }
 
-    /* Each card is also a flex container (column) */
     .card {
       display: flex;
       flex-direction: column;
