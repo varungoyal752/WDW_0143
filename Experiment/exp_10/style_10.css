@@ -1,0 +1,85 @@
+/* Mobile styles first */
+body {
+  margin: 0;
+  font-family: "Times New Roman", serif;
+}
+
+h2, p {
+  margin: 0;
+  padding: 0 1rem;
+}
+
+a {
+  color: white;
+  text-decoration: none;
+}
+
+.navbar {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #222;
+  color: white;
+}
+
+.logo {
+  padding: 1rem;
+  font-size: 1.4rem;
+  font-weight: bold;
+}
+
+#menu-toggle {
+  display: none;
+}
+
+.hamburger {
+  font-size: 1.8rem;
+  cursor: pointer;
+}
+
+.actions {
+  display: flex;
+  gap: 1rem;
+  padding: 1rem;
+  font-weight: bold;
+}
+
+.links {
+  display: none;            /* menu hidden on mobile */
+  flex-direction: column;
+  align-items: center;
+  width: 100%;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  background-color: #333;
+}
+
+.links a {
+  display: block;
+  padding: 0.6rem 1rem;
+}
+
+#menu-toggle:checked ~ .links {
+  display: flex;            /* show menu when ticked */
+}
+
+/* Bigger screens */
+@media (min-width: 769px) {
+  .hamburger {
+    display: none;
+  }
+
+  .links {
+    display: flex;
+    flex-direction: row;
+    width: auto;
+    background-color: transparent;
+    order: 1;
+  }
+
+  .actions {
+    order: 2;
+  }
+}
